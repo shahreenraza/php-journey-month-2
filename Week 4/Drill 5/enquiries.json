@@ -1,0 +1,37 @@
+[
+    {
+        "id": "enq_6ac246bbd7e6b4.33076987",
+        "name": "Shahreen Raza",
+        "email": "shahreen.raza772@gmail.com",
+        "phone": "9865622331",
+        "service": "Web Development",
+        "budget": "$5,000 - $10,000",
+        "message": "rtreterfgdsmvdxmk",
+        "status": "New",
+        "created_at": "2026-10-04 12:29:47"
+    }
+    ,
+{
+    "id": "enq_6ac246bbd7e6b4.33076987",
+    "name": "Shahreen Raza",
+    "email": "shahreen.raza772@gmail.com",
+    "phone": "9865622331",
+    "service": "Web Development",
+    "budget": "$5,000 - $10,000",
+    "message": "duplicate of the first",
+    "status": "New",
+    "created_at": "2026-10-04 12:29:47"
+},
+{
+    "id": "enq_test_bad_name",
+    "name": "",
+    "email": "ok@example.com",
+    "created_at": "2026-10-05 10:00:00"
+},
+{
+    "id": "enq_test_bad_email",
+    "name": "Bad Email",
+    "email": "notanemail",
+    "created_at": "2026-10-06 10:00:00"
+}
+]
